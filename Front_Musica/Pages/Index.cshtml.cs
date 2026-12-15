@@ -27,9 +27,13 @@ namespace Front_Musica.Pages
             this.IRolesPresentacion = IRolesPresentacion;
             this.IRoles_PermisosPresentacion = IRoles_PermisosPresentacion;
             this.IPermisosPresentacion = IPermisosPresentacion;
+
         }
         public bool EstaLogueado = false;
         public bool MostrarRegistro { get; set; } = false;
+        [BindProperty] public List<Albumes> Lista { get; set; }
+        [BindProperty] public Usuarios? Actual { get; set; }
+        [BindProperty] public Usuarios? Filtro { get; set; }
         [BindProperty] public string? Email { get; set; }
         [BindProperty] public string? Contraseña { get; set; }
         [BindProperty] public string? NuevoNombre { get; set; }

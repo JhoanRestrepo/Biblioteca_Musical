@@ -75,3 +75,309 @@ body {
     margin: auto;
     background: white;
 }
+
+/**/
+
+:root {
+    --color-naranja: #FF7000;
+    --color-naranja-hover: #ff8524;
+    --color-turquesa: #399DAA;
+    --color-oscuro: #1c1c1c;
+    --color-superficie: #262626;
+    --color-superficie-alta: #303030;
+    --color-borde: #424242;
+    --color-texto: #f5f5f5;
+    --color-texto-suave: #b8c7ca;
+}
+
+/* Base global */
+html, body {
+    background-color: var(--color-oscuro);
+    color: var(--color-texto);
+    margin-bottom: 60px;
+}
+
+h1, h2, h3, .display-4 {
+    color: var(--color-naranja);
+    font-weight: 700;
+}
+
+/* Barra superior (_Layout.cshtml) */
+.navbar-custom {
+    background-color: var(--color-superficie) !important;
+    border-bottom: 1px solid rgba(57, 157, 170, 0.35) !important;
+}
+
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link,
+    .navbar-custom .dropdown-toggle {
+        color: var(--color-texto) !important;
+    }
+
+        .navbar-custom .nav-link:hover,
+        .navbar-custom .dropdown-toggle:hover,
+        .navbar-custom .navbar-brand:hover {
+            color: var(--color-naranja) !important;
+        }
+
+    .navbar-custom .dropdown-menu {
+        background-color: var(--color-superficie-alta);
+        border: 1px solid rgba(57, 157, 170, 0.3);
+    }
+
+    .navbar-custom .dropdown-item {
+        color: var(--color-texto);
+    }
+
+        .navbar-custom .dropdown-item:hover,
+        .navbar-custom .dropdown-item:focus {
+            background-color: var(--color-turquesa);
+            color: var(--color-oscuro);
+        }
+
+/* Login con tarjeta centrada */
+.login-wrapper {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    background: radial-gradient(circle at top, rgba(57, 157, 170, 0.22) 0%, var(--color-oscuro) 70%);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--color-superficie);
+    border: 1px solid rgba(57, 157, 170, 0.4);
+    border-radius: 16px;
+    padding: 2.25rem;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+}
+
+.login-brand {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+    .login-brand h1 {
+        color: var(--color-naranja);
+        font-size: 2rem;
+        margin-bottom: 0.25rem;
+    }
+
+    .login-brand p {
+        color: var(--color-turquesa);
+        font-size: 0.95rem;
+        margin: 0;
+    }
+
+.login-card label {
+    display: block;
+    color: var(--color-turquesa);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.login-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.75rem;
+}
+
+.login-creditos {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--color-texto-suave);
+}
+
+    .login-creditos span {
+        color: var(--color-naranja);
+    }
+
+/* Contenedores y tablas de ventanas */
+.containers_vn {
+    background-color: var(--color-superficie);
+    border: 1px solid rgba(57, 157, 170, 0.35);
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.tb_data,
+.tb_data > :not(caption) > * > * {
+    background-color: var(--color-superficie-alta) !important;
+    color: var(--color-texto) !important;
+    border-color: var(--color-borde) !important;
+}
+
+    .tb_data th {
+        background-color: var(--color-oscuro) !important;
+        color: var(--color-naranja) !important;
+        border-bottom: 2px solid var(--color-turquesa) !important;
+    }
+
+    .tb_data tbody tr:hover > * {
+        background-color: rgba(57, 157, 170, 0.14) !important;
+    }
+
+/* Inputs y selects */
+.form-control,
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="datetime-local"],
+select {
+    background-color: var(--color-oscuro) !important;
+    color: var(--color-texto) !important;
+    border: 1px solid var(--color-borde) !important;
+    border-radius: 8px;
+}
+
+    .form-control::placeholder,
+    input::placeholder {
+        color: #9aa8ab;
+    }
+
+    .form-control:focus,
+    input:focus,
+    select:focus {
+        background-color: var(--color-oscuro) !important;
+        color: var(--color-texto) !important;
+        border-color: var(--color-turquesa) !important;
+        box-shadow: 0 0 0 3px rgba(57, 157, 170, 0.25) !important;
+    }
+
+/* Botones */
+.btn-naranja {
+    flex: 1 1 100%;
+    background-color: var(--color-naranja);
+    color: var(--color-oscuro);
+    border: none;
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+    .btn-naranja:hover {
+        background-color: var(--color-naranja-hover);
+        color: var(--color-oscuro);
+    }
+
+.btn-secundario {
+    flex: 1;
+    background-color: transparent;
+    color: var(--color-texto);
+    border: 1px solid var(--color-turquesa);
+    border-radius: 8px;
+    padding: 0.5rem 0.85rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .btn-secundario:hover {
+        background-color: rgba(57, 157, 170, 0.18);
+        border-color: var(--color-naranja);
+        color: var(--color-naranja);
+    }
+
+/* Barra del reproductor fija abajo */
+#barra-reproductor,
+.barra-reproductor {
+    background-color: var(--color-superficie) !important;
+    color: var(--color-texto) !important;
+    border-top: 2px solid var(--color-turquesa) !important;
+}
+
+/* Popups */
+.popup {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 1050;
+}
+
+.pp_inner,
+.pp_del_inner,
+.pp_ms_inner {
+    background-color: var(--color-superficie-alta);
+    color: var(--color-texto);
+    border: 1px solid var(--color-turquesa);
+    border-radius: 12px;
+}
+
+/* Reproductor Opción 2: Cápsula Flotante ------------------------- */
+#barra-reproductor {
+    left: 1.5rem !important;
+    right: 1.5rem !important;
+    bottom: 1rem !important;
+    width: auto !important;
+    background: rgba(28, 28, 28, 0.94) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(57, 157, 170, 0.45) !important;
+    border-radius: 16px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.75);
+    padding: 0.7rem 1.25rem;
+    z-index: 1040;
+    color: #f5f5f5 !important;
+}
+
+#portada-cancion-activa {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #FF7000;
+}
+
+#barra-reproductor small,
+#barra-reproductor .text-muted {
+    color: #399DAA !important;
+    font-weight: 600;
+}
+
+#titulo-cancion-activa {
+    color: #ffffff !important;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+#album-cancion-activa {
+    color: #FF7000 !important;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+#btn-prev,
+#btn-next {
+    background-color: rgba(57, 157, 170, 0.15) !important;
+    border: 1px solid #399DAA !important;
+    color: #399DAA !important;
+    border-radius: 10px;
+    padding: 0.4rem 0.75rem;
+    transition: all 0.2s ease;
+}
+
+    #btn-prev:hover:not(:disabled),
+    #btn-next:hover:not(:disabled) {
+        background-color: #FF7000 !important;
+        border-color: #FF7000 !important;
+        color: #1c1c1c !important;
+    }
+
+#reproductor-unico {
+    height: 38px;
+    color-scheme: dark;
+    filter: invert(0.88) hue-rotate(180deg);
+}
